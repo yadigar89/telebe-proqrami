@@ -1,41 +1,31 @@
-# Tələbə İdarəetmə Proqramı
+# Student Management Program
 
-Rust dilində yazılmış sadə terminal proqramı. Tələbə siyahısını saxlayır, əlavə edir, axtarır, silir, sıralayır və fayla yazır.
+A simple terminal program written in Rust. It stores, adds, searches, deletes, sorts, and saves a list of students to a file.
 
-## İşə salmaq
+[![Rust](https://github.com/yadigar89/telebe-proqrami/actions/workflows/rust.yml/badge.svg)](https://github.com/yadigar89/telebe-proqrami/actions)
 
-```
-cargo run
-```
+## Running the program
 
-## Menyu
+## Menu
 
-1. Tələbələrin siyahısı
-2. Tələbə əlavə et
-3. Fayla saxla
-4. Tələbə axtar
-5. Tələbə sil
-6. Yaşı dəyiş
-7. Yaşa görə sırala
-8. Yaşdan böyük olanların sayı
-9. Çıxış
+1. List of students
+2. Add a student
+3. Save to file
+4. Search for a student
+5. Delete a student
+6. Update age
+7. Sort by age
+8. Count of students older than a given age
+9. Exit
 
-## Məlumatın saxlanması
+## Data storage
 
-Məlumat `telebeler.txt` faylında hər sətirdə bir tələbə olmaqla saxlanılır:
+Data is stored in the `telebeler.txt` file with one student per line:
 
-```
-Ad, yaş, ixtisas
-```
+When the program starts, the file is read. If the file does not exist, it starts with an empty list.
 
-Proqram açılanda fayl oxunur. Fayl yoxdursa, boş siyahı ilə başlayır.
+## Tests
 
-## Testlər
+## Topics learned
 
-```
-cargo test
-```
-
-## Öyrənilən mövzular
-
-Rust: struct, enum, Result, fayl oxuma/yazma, modullar, testlər, trait, iter/filter/map.
+Rust: struct, enum, Result, file reading/writing, modules, tests, traits, iter/filter/map.
