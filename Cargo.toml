@@ -2,5 +2,7 @@
 name = "salam"
 version = "0.1.0"
 edition = "2024"
+description = "A student list command line program written in Rust"
+license = "MIT"
 
 [dependencies]
